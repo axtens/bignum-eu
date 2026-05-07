@@ -1,0 +1,4 @@
+# Guide GitHub Linguist to classify Euphoria sources correctly.
+*.e linguist-language=Euphoria
+*.ex linguist-language=Euphoria
+*.exw linguist-language=Euphoria
